@@ -1,3 +1,5 @@
+Welcome to the Pure Berries wiki.
+
 # Berry Locations
 
 ## Sweet Berry Bush
