@@ -1,1 +1,1 @@
-Welcome to the sweetberryfoods wiki!
+Welcome to the Pure Berries wiki!
