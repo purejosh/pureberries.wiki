@@ -1,15 +1,15 @@
 # Berry Locations
 
-### Sweet Berry Bush
+## Sweet Berry Bush
 
 
-### Blueberry Bush
+## Blueberry Bush
 
 
-### Cloudberry Bush
+## Cloudberry Bush
 
 
-### Goji Berry Bush
+## Goji Berry Bush
 
 
-### Glow Berry Vine
+## Glow Berry Vine
