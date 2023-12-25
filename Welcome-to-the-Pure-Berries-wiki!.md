@@ -1,1 +1,0 @@
-Please choose a section on the right.
