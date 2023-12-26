@@ -1,6 +1,7 @@
 I strongly encourage you use a recipe viewer, such as REI or EMI. Recipes from Pure Berries are given to the player when they obtain the base berry, so if you refuse to use a recipe viewer, you will be able to use the vanilla crafting guide. 
 
 ## Cooked Berries
+![smelter-options](https://i.ibb.co/BnjczjM/smelter-options.png)<br>
 ![berry-cooked-recipe](https://i.ibb.co/xHjds4h/berry-cooked-recipe.gif)
 
 ## Cocoa Covered Berries
