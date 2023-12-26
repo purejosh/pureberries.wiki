@@ -1,6 +1,7 @@
 Welcome to the Pure Berries wiki.
 
 # Berry Locations
+All berry crops grow on grass, all vanilla dirts, and podzol, unless otherwise stated. 
 
 ## Sweet Berry Bush
 ![sweet-berry-bush](https://i.ibb.co/26RMc7w/sweet-berry-bush-small.png)
