@@ -1,4 +1,4 @@
-![sweetberryfoods-title](https://i.ibb.co/v1qjMp5/sweetberryfoods-title.png)
+![sweetberryfoods-title](https://i.ibb.co/ZHy2sHM/pureberries-title.png)
 
 ***
 
