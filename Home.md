@@ -1,5 +1,7 @@
 ![sweetberryfoods-title](https://i.ibb.co/v1qjMp5/sweetberryfoods-title.png)
 
+***
+
 Welcome to the Pure Berries wiki.
 
 > Choose a section to learn more:
